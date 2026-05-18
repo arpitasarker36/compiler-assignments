@@ -1,0 +1,4 @@
+int a=22;
+int b=33;
+cout<< a+b;
+cout<<"hello";
